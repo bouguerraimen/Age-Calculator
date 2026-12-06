@@ -12,6 +12,6 @@ A mini project that uses HTML, CSS, and JavaScript to calculate a person's age.
 
 ## Live Demo
 
-[View the project](https://your-username.github.io/age-calculator/)
+[View the project]((https://bouguerraimen.github.io/Age-Calculator/))
 
 
